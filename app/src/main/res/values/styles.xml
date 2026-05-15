@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.NammaMetroSahaya" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#4A235A</item>
+        <item name="android:navigationBarColor">#FFF7FB</item>
+    </style>
+</resources>

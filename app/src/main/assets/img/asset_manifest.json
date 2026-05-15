@@ -1,0 +1,80 @@
+{
+  "purpose": "Offline visual guide assets for Namma-Metro Sahaya.",
+  "format": "AI-generated scenario illustrations are bundled for tunnel-safe offline use, with real Wikimedia photos retained as secondary references.",
+  "downloaded_assets": [
+    "generated_guide_sheet.png",
+    "generated_line_guide_sheet.png",
+    "ai_security.png",
+    "ai_token_gate.png",
+    "ai_platform_boarding.png",
+    "ai_platform_purple.png",
+    "ai_platform_green.png",
+    "ai_platform_yellow.png",
+    "ai_interchange.png",
+    "ai_interchange_purple_green.png",
+    "ai_interchange_green_yellow.png",
+    "ai_train_alight.png",
+    "ai_exit_gate.png",
+    "ai_exit_token_qr.png",
+    "security_gate.jpg",
+    "token_tickets.jpg",
+    "train_board.jpg",
+    "train_interior.jpg",
+    "train_display.jpg",
+    "majestic_interchange.jpg",
+    "majestic_station_2025.jpg",
+    "platform_view.jpg",
+    "rv_road_station.jpg",
+    "silk_board_station.jpg"
+  ],
+  "sources": [
+    {
+      "file": "generated_guide_sheet.png",
+      "source": "Generated with the built-in image generation tool for this project; cropped into ai_*.png guide panels."
+    },
+    {
+      "file": "generated_line_guide_sheet.png",
+      "source": "Generated with the built-in image generation tool for this project; cropped into line-aware ai_platform_*, ai_interchange_*, and ai_exit_token_qr.png panels."
+    },
+    {
+      "file": "security_gate.jpg",
+      "source": "Wikimedia Commons: Bengaluru metro waiting queue at passenger swiping entrance gate at ksr railway station metro.jpg"
+    },
+    {
+      "file": "token_tickets.jpg",
+      "source": "Wikimedia Commons: Namma Metro Tickets 1.jpg"
+    },
+    {
+      "file": "train_board.jpg",
+      "source": "Wikimedia Commons: Namma Metro.jpg"
+    },
+    {
+      "file": "train_interior.jpg",
+      "source": "Wikimedia Commons: Inside Namma Metro Train 1503.jpg"
+    },
+    {
+      "file": "train_display.jpg",
+      "source": "Wikimedia Commons: Station display inside Namma metro train, Bangalore (2025).jpg"
+    },
+    {
+      "file": "majestic_interchange.jpg",
+      "source": "Wikimedia Commons: Namma Metro - Majestic 12.jpg"
+    },
+    {
+      "file": "majestic_station_2025.jpg",
+      "source": "Wikimedia Commons: Nadaprabhu Kempegowda Stn., Majestic metro station (Jan '25).jpg"
+    },
+    {
+      "file": "platform_view.jpg",
+      "source": "Wikimedia Commons: Nallur Halli metro station (Platform).jpg"
+    },
+    {
+      "file": "rv_road_station.jpg",
+      "source": "Wikimedia Commons: Rashtreeya Vidyalaya Road metro station (Mar '25).jpg"
+    },
+    {
+      "file": "silk_board_station.jpg",
+      "source": "Wikimedia Commons: Central Silk Board metro station (Mar '25).jpg"
+    }
+  ]
+}
